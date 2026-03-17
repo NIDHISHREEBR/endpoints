@@ -7,6 +7,10 @@ const productRoutes = require("./routes/productRoutes");
 const categoryRoutes = require("./routes/categoryRoutes");
 const orderRoutes = require("./routes/orderRoutes");
 
+const requestTimer = require("./middleware/requestTimer");
+
+app.use(requestTimer);
+
 app.use(express.json());
 
 // Logger Middleware

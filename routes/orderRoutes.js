@@ -6,5 +6,7 @@ const { validateOrder } = require("../middleware/validation");
 
 router.get("/", orderController.getOrders);
 router.post("/", validateOrder, orderController.createOrder);
+router.get("/product/:productId", orderController.getOrdersByProduct);
+router.delete("/:id", orderController.deleteOrder);
 
 module.exports = router;

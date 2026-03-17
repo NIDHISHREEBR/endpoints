@@ -20,3 +20,12 @@ exports.addCategory = (data)=>{
 
     return newCategory;
 };
+
+exports.deleteCategory = (id) => {
+    const index = categories.findIndex(c => c.id === id);
+
+    if (index === -1) return false;
+
+    categories.splice(index, 1);
+    return true;
+};
